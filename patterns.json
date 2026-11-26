@@ -1,0 +1,11 @@
+{
+  "_note": "NAZIFA (Regex + Testing): put the regex patterns here. DEAN (PHP): php/analyze.php reads this file and runs each pattern against the pasted text.",
+  "patterns": [
+    {
+      "_note": "NAZIFA: copy this block for each new pattern",
+      "name": "",
+      "regex": "",
+      "description": ""
+    }
+  ]
+}

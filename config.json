@@ -1,0 +1,13 @@
+{
+  "_note": "BRAIN (Server/Database): put connection settings here. DEAN (PHP): php/ files read this file for settings.",
+  "database": {
+    "host": "",
+    "name": "",
+    "user": "",
+    "password": ""
+  },
+  "files": {
+    "_note": "Where the saved scam emails text file lives (read/written by DEAN's PHP)",
+    "scam_emails": "data/scam_emails.txt"
+  }
+}
