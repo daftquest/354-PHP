@@ -1,0 +1,29 @@
+{
+  "patterns": [
+    {
+      "name": "Urgent Language",
+      "regex": "/\\b(urgent|immediately|act now|limited time|expires today)\\b/i",
+      "description": "Uses urgent language to pressure the recipient."
+    },
+    {
+      "name": "Suspicious Links",
+      "regex": "/\\b(click here|click now|follow this link)\\b/i",
+      "description": "Encourages the recipient to click a link."
+    },
+    {
+      "name": "Account Verification",
+      "regex": "/\\b(verify|confirm|update)\\s+(your\\s+)?(account|password|credentials|payment)\\b/i",
+      "description": "Requests verification or updating of sensitive information."
+    },
+    {
+      "name": "Prize or Reward",
+      "regex": "/\\b(you have won|claim your prize|free gift|congratulations)\\b/i",
+      "description": "Uses a prize or reward claim to attract the recipient."
+    },
+    {
+      "name": "Account Threat",
+      "regex": "/\\b(account|access)\\s+(will be|has been)\\s+(suspended|locked|disabled)\\b/i",
+      "description": "Threatens account suspension or loss of access."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Sender: scammer@fakebank.com
+Title: Fake Bank Scam
+Body: Verify your account now: http://fakewebsite.gov
+--------------------
+Sender: newscammer@example.com
+Title: Your account is in danger
+Body: Your account has been locked.
+--------------------

@@ -1,0 +1,13 @@
+/*Tyra (Front-end): Skeleton layout right now*/
+
+body { font-family: sans-serif; margin: 0; }
+
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 1rem; }
+
+nav a { margin-right: 1rem; }
+
+section { border-top: 1px solid #999; padding: 1rem 0; line-height: 1.5; }
+
+textarea, input { display: block; width: 80ch; box-sizing: border-box; margin-bottom: 1rem; }
+
+label {display: block; margin-bottom: 0.5rem; }

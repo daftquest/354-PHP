@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkLens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>LinkLens</h1>
+    <nav>
+      <a href="#checker">Check Email</a>
+      <a href="#examples">Examples</a>
+      <a href="#add">Add Email</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- CHECKER -->
+    <section id="checker">
+      <h2>Check an Email</h2>
+
+      <!-- Form submits to the PHP analyzer.
+           DEAN (PHP): put the analyzer code in php/process.php
+           NAZIFA (Regex + Testing): regex patterns used by process.php -->
+      <form id="check-form" action="php/process.php" method="post">
+
+        <label for="sender-email">Enter Email:</label>
+        <input type="email" id="sender-email" name="sender" required>
+
+        <label for="email-title">Subject:</label>
+        <input type="text" id="email-title" name="title" required>
+
+        <label for="email-body">Body of Email:</label>
+        <textarea id="email-body" name="body" rows="8" required></textarea>
+
+        <button type="submit">Analyze</button>
+      </form>
+
+      <div id="results">
+        <h3>Results</h3>
+        <!-- Verdict + reasons get inserted here -->
+        <p id="result-verdict"></p>
+        <ul id="result-reasons"></ul>
+      </div>
+    </section>
+
+    <!-- KNOWN SCAM EMAILS -->
+    <section id="examples">
+      <h2>Known Scam Emails</h2>
+
+      <!-- List loaded from the text file (data/scam_emails.txt)
+           DEAN (PHP): php/get_examples.php reads the text file
+           BRIAN (Server/Database): if examples move to a database, connect it here -->
+      <ul id="example-list"></ul>
+    </section>
+
+    <!--  ADD A SCAM EMAIL -->
+    <section id="add">
+      <h2>Add a Scam Email</h2>
+
+      <!-- Saves a new email into the text file
+           DEAN (PHP): php/add_example.php appends to data/scam_emails.txt
+           BRIAN (Server/Database): save to database instead, if used -->
+      <form id="add-form" action="php/add_example.php" method="post">
+        <label for="new-scam-email">Email Address:</label>
+        <input type="email" id="new-scam-email" name="sender" required>
+
+        <label for="new-title">Subject:</label>
+        <input type="text" id="new-title" name="title" required>
+
+        <label for="new-body">Body of Email:</label>
+        <textarea id="new-body" name="body" rows="6" required></textarea>
+        <button type="submit">Save</button>
+      </form>
+      <p id="add-message"></p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>LinkLens</p>
+  </footer>
+
+  <!-- Tyra (Front-end): JavaScript here -->
+  <script src="app.js"></script>
+</body>
+</html>

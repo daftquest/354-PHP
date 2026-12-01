@@ -10,20 +10,22 @@ if ($_SERVER["REQUEST_METHOD"] != "POST") {
     exit;
 }
 
-// email title and body from
+// email title and body
+$sender = trim($_POST["sender"] ?? "");
 $title = trim($_POST["title"] ?? "");
 $body = trim($_POST["body"] ?? "");
 
-// user should enter title and body
-if ($title == "" || $body == "") {
+// user should enter email, title, and body
+if ($sender == "" || $title == "" || $body == "") {
     http_response_code(400);
-    echo json_encode(["error" => "Please enter the title and body"]);
+    echo json_encode(["error" => "Please enter the email, title, and body."]);
     exit;
 }
 
 // file for  stores scam emails
 $fileName = __DIR__ . "/../data/scam_emails.txt";
-$emailContent = "Title: " . $title . "\n";
+$emailContent = "Sender: " . $sender . "\n";
+$emailContent .= "Title: " . $title . "\n";
 $emailContent .= "Body: " . $body . "\n";
 $emailContent .= "--------------------\n";
 
