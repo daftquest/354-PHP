@@ -12,6 +12,9 @@
     $myvalue = $myvalue + 2;
     echo "$myvalue<br>";
 
+    //This automatic conversion also works in the middle of an operation.
+    $myvalue = 1 + "1";
+    echo "<br>1 + \"1\" is $myvalue";
 ?>
 </p>
 ```
