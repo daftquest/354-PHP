@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>PHP Example</title>
+        <link rel="stylesheet" href="presentationstyle.css">
+
+    </head>
+
+    <body>
+        <section class="maincontent">
+            <h1>
+                More about PHP
+            </h1>
+            <h2>Garbage Collection</h2>
+            <p>
+                PHP uses <strong>reference counting</strong> as its main garbage collection system.<br>
+                Versions 5.3 and onward additionally use <strong>Collecting Cycles</strong> to catch circular reference memory leaks.
+                This system tracks variables whose reference count is decreased, but does not become zero. The full explanation is available in the <a href="https://www.php.net/manual/en/features.gc.collecting-cycles.php">PHP Manual</a>
+            </p>
+
+            <h2>Optimizations</h2>
+            <p>
+                PHP does not implement tail call elimination.<br>
+            </p>
+        </section> 
+    </body>
+</html>
