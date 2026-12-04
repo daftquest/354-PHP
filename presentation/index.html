@@ -1,87 +1,421 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <title>PHP Example</title>
-        <link rel="stylesheet" href="presentationstyle.css">
+<head>
+    <meta charset="UTF-8">
+    <title>PHP Example</title>
+    <link rel="stylesheet" href="presentationstyle.css">
 
-    </head>
+</head>
 
-    <body>
-        <section class="maincontent">
-            <h1>
-                PHP Overview
-            </h1>
-            <h2>
-                Language Description / History
-            </h2>
-            <p>
-                PHP is a free, open-source programming language for server-side-scripting.<br>
-                PHP stands for “PHP: Hypertext Processor”<br>
-                PHP code can contain HTML, CSS, and Javascript<br>
-                PHP code executes on the server side and returns the result to the user’s browser as purely HTML. [1]
-            </p>
-            <p>
-                PHP was created by Rasmus Lerdorf in 1993, released in 1995.
-                Rasmus first wrote Common Gateway Interfaces (interface allowing web servers to execute an external program to process HTTP(S) user requests) in C for personal websites. Later, he extended them to work with HTML forms and communicate with databases. This was the first version of PHP, at the time short for “Personal Home Page/Forms Interpreter” (PHP/FI).
-                Modern PHP began with PHP 3, which was written by Zeev Suraski and Andi Gutman in 1997. The new PHP compiler is the Zend Engine, hosted by the Israeli company Zend Technologies. [2]
-            </p>
-            <p>
-                PHP is most well known for enabling dynamic web pages, that is, web pages which can generate HTML content based on user input. PHP is also a useful language for basic interfacing with server-side databases, as it can connect to and manipulate databases. A common and simple database system for PHP is MySQL. [3]
-            </p>
-            <p>
-                PHP is also the source of database vulnerabilities in web pages, like SQL injection attacks. PHP continues to receive security updates and new sanitization standards form to combat vulnerabilities. A major recent example was the PHP2Shell vulnerability in October of this year, where an error in memory safety allowed for arbitrary code execution on nearly all websites using PHP. [4]
-            </p>
-            <p>
-                <cite>
-                    [1] <a href ="https://www.w3schools.com/php/php_intro.asp" target="_blank">w3schools PHP Intro</a> <br>
-                    [2] <a href="https://en.wikipedia.org/wiki/PHP" target="_blank">Wikipedia PHP</a>                           <br>
-                    [3] <a href="https://www.w3schools.com/php/php_mysql_intro.asp" target="_blank">w3schools PHP MySQL Intro</a>           <br>
-                    [4] <a href="https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching" target="_blank">America's Cyber Defense Agency PHP October Vulnerability Alert</a>
-                </cite>
-            </p>
+<body>
+    <section class="maincontent">
+        <h1>
+            PHP Overview
+        </h1>
+        <h2>
+            Language Description / History
+        </h2>
+        <p>
+            PHP is a free, open-source programming language for server-side-scripting.<br>
+            PHP stands for “PHP: Hypertext Processor”<br>
+            PHP code can contain HTML, CSS, and Javascript<br>
+            PHP code executes on the server side and returns the result to the user’s browser as purely HTML. [1]
+        </p>
+        <p>
+            PHP was created by Rasmus Lerdorf in 1993, released in 1995.
+            Rasmus first wrote Common Gateway Interfaces (interface allowing web servers to execute an external program
+            to process HTTP(S) user requests) in C for personal websites. Later, he extended them to work with HTML
+            forms and communicate with databases. This was the first version of PHP, at the time short for “Personal
+            Home Page/Forms Interpreter” (PHP/FI).
+            Modern PHP began with PHP 3, which was written by Zeev Suraski and Andi Gutman in 1997. The new PHP compiler
+            is the Zend Engine, hosted by the Israeli company Zend Technologies. [2]
+        </p>
+        <p>
+            PHP is most well known for enabling dynamic web pages, that is, web pages which can generate HTML content
+            based on user input. PHP is also a useful language for basic interfacing with server-side databases, as it
+            can connect to and manipulate databases. A common and simple database system for PHP is MySQL. [3]
+        </p>
+        <p>
+            PHP is also the source of database vulnerabilities in web pages, like SQL injection attacks. PHP continues
+            to receive security updates and new sanitization standards form to combat vulnerabilities. A major recent
+            example was the PHP2Shell vulnerability in October of this year, where an error in memory safety allowed for
+            arbitrary code execution on nearly all websites using PHP. [4]
+        </p>
+        <p>
+            <cite>
+                [1] <a href="https://www.w3schools.com/php/php_intro.asp" target="_blank">w3schools PHP Intro</a> <br>
+                [2] <a href="https://en.wikipedia.org/wiki/PHP" target="_blank">Wikipedia PHP</a> <br>
+                [3] <a href="https://www.w3schools.com/php/php_mysql_intro.asp" target="_blank">w3schools PHP MySQL
+                    Intro</a> <br>
+                [4] <a
+                    href="https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching"
+                    target="_blank">America's Cyber Defense Agency PHP October Vulnerability Alert</a>
+            </cite>
+        </p>
 
-            <h2>
-                Links to Specification, Official Documentation, Tutorials
-            </h2>
-            <p>
-                <a href ="https://www.w3schools.com/php/php_intro.asp" target="_blank">w3schools PHP Intro</a> <br>
-                <a href="https://phplang.org/" target="_blank">PHP Language Specification</a> <br>
-                <a href="https://www.php.net/" target="_blank">Official PHP Site</a>
-            </p>
+        <h2>
+            Links to Specification, Official Documentation, Tutorials
+        </h2>
+        <p>
+            <a href="https://www.w3schools.com/php/php_intro.asp" target="_blank">w3schools PHP Intro</a> <br>
+            <a href="https://phplang.org/" target="_blank">PHP Language Specification</a> <br>
+            <a href="https://www.php.net/" target="_blank">Official PHP Site</a>
+        </p>
 
-            <h2>
-                Installation Instructions and Use
-            </h2>
-            <p>
-                <a href="https://www.php.net/manual/en/install.php" target="_blank">https://www.php.net/manual/en/install.php</a> - Instructions for downloading on different systems<br>
-                The recommended option is to download PHP directly from their website <a href="https://www.php.net/" target="_blank">https://www.php.net/</a>
-            </p>
+        <h2>
+            Installation Instructions and Use
+        </h2>
+        <p>
+            <a href="https://www.php.net/manual/en/install.php"
+                target="_blank">https://www.php.net/manual/en/install.php</a> - Instructions for downloading on
+            different systems<br>
+            The recommended option is to download PHP directly from their website <a href="https://www.php.net/"
+                target="_blank">https://www.php.net/</a>
+        </p>
 
-            <h2>
-                Intro Programs
-            </h2>
-            <p>
-                <a href="examples/mypage.php" target="_blank">header example</a><br>
-                <a href="examples/header.md" target="_blank">header raw code</a>
-            </p>
-            <p>
-                <a href="examples/loops.php" target="_blank">loops example</a><br>
-                <a href="examples/loops.md" target="_blank">loops raw code</a>
-            </p>
-            <p>
-                <a href="examples/variables.php" target="_blank">type conversions example</a><br>
-                <a href="examples/variables.md" target="_blank">type conversions raw code</a>
-            </p>
-            <p>
-                <a href="examples/parameter.php" target="_blank">parameter passing example</a><br>
-                <a href="examples/parameter.md" target="_blank">parameter passing raw code</a>
-            </p>
+        <h2>
+            Intro Programs
+        </h2>
 
-            <p>
-                <a href="extra.html" target="_blank">Extra Properties</a><br>
-            </p>
-        </section>
+        <!-- For Code Snippets -->
+        <p>
+            <a href="examples/mypage.php" target="_blank">header example</a><br>
+
+        <pre class="code-snippet"><code>
+&lt;?php
+    $title = "PHP Header Example";
+    include('header.php')
+?&gt;
+        &lt;section class="maincontent"&gt;
+            &lt;h1&gt;
+                This is my page.
+            &lt;/h1&gt;
+            &lt;p&gt;
+                There is lots of content here, indeed.
+            &lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                </code></pre>
+
+        <a href="examples/header.md" target="_blank">header raw code</a>
+
+        <pre class="code-snippet"><code>
+                    ## header.php
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;&lt;?php 
+        if (defined("title")){
+            echo $title;
+        } else {
+            echo "PHP Example";
+        }
+        ?&gt;&lt;/title&gt;
+        &lt;link rel="stylesheet" href="../presentationstyle.css"&gt;
+
+    &lt;/head&gt;
+
+    &lt;body&gt;
+        &lt;header class="header"&gt;
+            &lt;section style="-ms-flex-align: center;"&gt;
+                &lt;p style="display: inline;"&gt;
+                    My page
+                &lt;/p&gt;
+                &lt;p style="display: inline;"&gt;
+                    &lt;a href="mypage.php"&gt;About&lt;/a&gt;
+                &lt;/p&gt;
+                &lt;p style="display: inline;"&gt;
+                    &lt;a href="mypage2.php"&gt;Images&lt;/a&gt;
+                &lt;/p&gt;
+                &lt;div&gt;&lt;/div&gt;
+            &lt;/section&gt;
+        &lt;/header&gt;
+
+## mypage.php
+&lt;?php
+    $title = "PHP Header Example";
+    include('header.php')
+?&gt;
+        &lt;section class="maincontent"&gt;
+            &lt;h1&gt;
+                This is my page.
+            &lt;/h1&gt;
+            &lt;p&gt;
+                There is lots of content here, indeed.
+            &lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+
+## mypage2.php
+&lt;?php
+    $title = "PHP Horse Example";
+    include('header.php')
+?&gt;
+        &lt;section class="maincontent"&gt;
+            &lt;h1&gt;
+                These are my horses.
+            &lt;/h1&gt;
+            &lt;img src="src/header-coastal-horses.jpg" width="80%"&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+                </code></pre>
+
+        </p>
+        <p>
+            <a href="examples/loops.php" target="_blank">loops example</a><br>
+
+        <pre class="code-snippet"><code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;PHP Loops Example&lt;/title&gt;
+        &lt;link rel="stylesheet" href="../presentationstyle.css"&gt;
+
+    &lt;/head&gt;
+
+&lt;body&gt;
+&lt;section class="maincontent"&gt;
+    &lt;h1&gt;
+        PHP Loops example
+    &lt;/h1&gt;
+    &lt;p&gt;
+        PHP allows you to write code, and echo results into the tag the PHP is embedded in.&lt;br&gt;
+        Here, a for loop is ran to print results into a p tag.
+    &lt;/p&gt;
+    &lt;p class="codeoutput"&gt;
+    &lt;?php
+
+    echo "&lt;strong&gt;A list of fruits to show a foreach loop.&lt;/strong&gt;&lt;br&gt;";
+    $foods = ["apple", "banana", "coconut", "durian"];
+
+    foreach ($foods as $value) {
+        echo "$value&lt;br&gt;";
+    }
+
+    echo "&lt;br&gt;&lt;strong&gt;Incrementing with a for loop.&lt;/strong&gt;&lt;br&gt;";
+
+    $i = 0;
+    for ($i = 0; $i < 5; $i++) {
+        echo "I can count to $i&lt;br&gt;";
+    }
+    $i--;
+    echo "I can only count to $i.&lt;br&gt;";
+    ?&gt;
+    &lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+
+
+
+        <a href="examples/loops.md" target="_blank">loops raw code</a>
+
+        <pre class="code-snippet"><code>
+    ## Loops.php
+
+&lt;h1&gt;
+    PHP Loops example
+&lt;/h1&gt;
+&lt;p&gt;
+    PHP allows you to write code, and echo results into the tag the PHP is embedded in.<br>
+    Here, a for loop is ran to print results into a p tag.
+&lt;/p&gt;
+&lt;p&gt;
+&lt;?php
+
+echo \"&lt;strong&gt;A list of fruits to show a foreach loop.&lt;/strong&gt;&lt;br&gt;\";
+$foods = ["apple", "banana", "coconut", "durian"];
+
+foreach ($foods as $value) {
+    echo "$value&lt;br&gt;";
+}
+
+echo "&lt;br&gt;&lt;strong&gt;Incrementing with a for loop.&lt;/strong&gt;&lt;br&gt;";
+
+$i = 0;
+for ($i = 0; $i < 5; $i++) {
+    echo "I can count to $i&lt;br&gt;";
+}
+$i--;
+echo "I can only count to $i.&lt;br&gt;";
+?&gt;
+&lt;/p&gt;
+
+</code></pre>
+
+        </p>
+        <p>
+            <a href="examples/variables.php" target="_blank">type conversions example</a><br>
+
+        <pre class="code-snippet"><code>
+    &lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;PHP Variable Example&lt;/title&gt;
+    &lt;/head&gt;
+        &lt;link rel="stylesheet" href="../presentationstyle.css"&gt;
+
+    &lt;/head&gt;
+
+&lt;body&gt;
+&lt;section class="maincontent"&gt;
+&lt;h1&gt;
+    PHP Type Conversions
+&lt;/h1&gt;
+&lt;p&gt;
+    Similarly to Python, PHP uses implicit type conversions. Types are automatically converted without the programmer needing to ever explicitly define their type.<br>
+    This conversion is done during runtime, PHP calls this &lt;a href="www.php.net/manual/en/language.types.type-juggling.php" target="_blank"&gt;type juggling.&lt;/a&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+&lt;/p&gt;
+&lt;p class="codeoutput"&gt;
+&lt;?php
+    //We first assign myvalue to a string
+    $myvalue = "Jacob";
+    echo "$myvalue&lt;br&gt;";
+    //Then change its type to an integer
+    $myvalue = 4;
+    echo "$myvalue&lt;br&gt;";
+    $myvalue = $myvalue + 2;
+    echo "$myvalue&lt;br&gt;";
+
+    //This automatic conversion also works in the middle of an operation.
+    $myvalue = 1 + "1";
+    echo "&lt;br&gt;1 + \"1\" is $myvalue";
+?&gt;
+&lt;/p&gt;
+&lt;/p&gt;
+</code></pre>
+
+        <a href="examples/variables.md" target="_blank">type conversions raw code</a>
+
+        <pre class="code-snippet"><code>
+    ## variables.php
+&lt;p&gt;
+&lt;?php
+    //We first assign myvalue to a string
+    $myvalue = "Jacob";
+    echo "$myvalue&lt;br&gt;";
+    //Then change its type to an integer
+    $myvalue = 4;
+    echo "$myvalue&lt;br&gt;";
+    $myvalue = $myvalue + 2;
+    echo "$myvalue&lt;br&gt;";
+
+    //This automatic conversion also works in the middle of an operation.
+    $myvalue = 1 + "1";
+    echo "&lt;br&gt;1 + \"1\" is $myvalue";
+?&gt;
+&lt;/p&gt;
+
+</code></pre>
+        </p>
+        <p>
+            <a href="examples/parameter.php" target="_blank">parameter passing example</a><br>
+
+        <pre class="code-snippet"><code>
+    &lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;PHP Parameter Passing Example&lt;/title&gt;
+        &lt;link rel="stylesheet" href="../presentationstyle.css"&gt;
+
+    &lt;/head&gt;
+
+&lt;body&gt;
+&lt;section class="maincontent"&gt;
+    &lt;h1&gt;
+        PHP Parameter Passing Example
+    &lt;/h1&gt;
+    &lt;p&gt;
+        By default, PHP passes variables by value. The value of the actual is copied and assigned to the formal. At return time, the formal is deallocated.&lt;br&gt;
+        However, you can use the &amp; tag in a function's parameters to instead force PHP to pass by reference.
+    &lt;/p&gt;
+    &lt;p class="codeoutput"&gt;
+    &lt;?php
+        $foods = ["apple", "banana", "coconut", "durian"];
+
+        //Returns the next list item from index i
+        function peek($list, $i){
+            $i++;
+            return $list[$i];
+        }
+
+        function nextItem($list, &$i){
+            $i++;
+            return $list[$i];
+        }
         
-    </body>
+        $iterator = -1;
+        //peek gets the next element of the list
+        echo(peek($foods, $iterator));
+        echo "&lt;br&gt;";
+        //nextItem gets the next item of the list and moves the iterator forward
+        echo(nextItem($foods, $iterator));
+        echo "&lt;br&gt;";
+        //the next time peek is called, iterator has been incremented.
+        echo(peek($foods, $iterator));
+
+    ?&gt;
+</code></pre>
+
+        <a href="examples/parameter.md" target="_blank">parameter passing raw code</a>
+
+        <pre class="code-snippet"><code>
+    ## parameter.php
+    &lt;h1&gt;
+        PHP Parameter Passing Example
+    &lt;/h1&gt;
+    &lt;p&gt;
+        By default, PHP passes variables by value. The value of the actual is copied and assigned to the formal. At return time, the formal is deallocated.&lt;br&gt;
+        However, you can use the &amp; tag in a function's parameters to instead force PHP to pass by reference.
+    &lt;/p&gt;
+    &lt;p class="codeoutput"&gt;
+    &lt;?php
+        $foods = ["apple", "banana", "coconut", "durian"];
+
+        //Returns the next list item from index i
+        function peek($list, $i){
+            $i++;
+            return $list[$i];
+        }
+
+        function nextItem($list, &$i){
+            $i++;
+            return $list[$i];
+        }
+        
+        $iterator = -1;
+        //peek gets the next element of the list
+        echo(peek($foods, $iterator));
+        echo "&lt;br&gt;";
+        //nextItem gets the next item of the list and moves the iterator forward
+        echo(nextItem($foods, $iterator));
+        echo "&lt;br&gt;";
+        //the next time peek is called, iterator has been incremented.
+        echo(peek($foods, $iterator));
+
+    ?&gt;
+    &lt;/p&gt;
+</code></pre>
+
+        </p>
+
+        <p>
+            <a href="extra.html" target="_blank">Extra Properties</a><br>
+        </p>
+    </section>
+
+</body>
+
 </html>
